@@ -34,7 +34,8 @@
     "js-yaml": "^4.3.1",
     "nanoid": "^3.3.17",
     "brace-expansion": "^2.1.3",
-    "postcss": "^8.5.32"
+    "postcss": "^8.5.32",
+    "cross-spawn": "^7.1.1"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
